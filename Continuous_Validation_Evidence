@@ -1,0 +1,45 @@
+//Generate Continuous Validation Evidence
+
+The CI pipeline must generate and preserve evidence whenever it executes. This evidence helps developers monitor software quality and identify failures.
+
+Validation Evidence Table
+
+Evidence Required| Information to Be Recorded
+Validation Test Results| Total number of tests executed, passed, failed, and skipped.
+Quality Check Outcomes| Quality criteria satisfied or not satisfied.
+Failed Validation Conditions| Details of failed tests, error messages, and reasons for failure.
+Software Version| Git commit identifier, branch name, and software version.
+Pipeline Execution Status| Pipeline status (Successful or Failed), execution date, and duration.
+Validation Report| Overall validation summary, test results, and quality assessment.
+
+Example Validation Evidence Record
+
+Field| Information
+Project Name| Digital Oral History Archive
+Pipeline Run ID| Pipeline-001
+Software Version| Git Commit ID
+Total Tests| 7
+Tests Passed| To be recorded
+Tests Failed| To be recorded
+Quality Checks| Functional, Security, Reliability, Performance, Maintainability, Usability
+Failed Conditions| To be recorded
+Pipeline Status| Successful / Failed
+Validation Summary| Overall software quality validation report.
+
+Evidence Preservation
+
+The following evidence should be saved after every pipeline execution:
+
+1. Automated test results.
+2. Failed test details and error logs.
+3. Software version and Git commit ID.
+4. Pipeline execution status.
+5. Performance testing reports.
+6. Code quality and coverage reports.
+7. Final validation summary.
+
+All evidence should be stored as CI pipeline artifacts for future review and auditing. Sensitive information such as passwords and private interview data must not be included in logs.
+
+Conclusion
+
+Continuous validation evidence helps the organization track software quality, identify defects, maintain security, and ensure that every software update meets the required quality standards.
